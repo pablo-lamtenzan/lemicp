@@ -1,0 +1,10 @@
+/lemipc
+/build/
+*.o
+*.d
+compile_commands.json
+.cache/
+/libft/libft.a
+/lemipc_display
+/CLAUDE.md
+/docs/

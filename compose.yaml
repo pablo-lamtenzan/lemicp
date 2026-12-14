@@ -1,0 +1,8 @@
+services:
+  dev:
+    build: .
+    user: "${DEV_USER:-1000:1000}"
+    ipc: private
+    volumes:
+      - .:/lem-ipc
+    command: make check
